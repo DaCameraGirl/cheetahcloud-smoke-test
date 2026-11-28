@@ -3,7 +3,7 @@ import json, os, socket
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 
-VERSION = "v2"
+VERSION = "v1"
 HEALTHY = True
 DATA = os.environ.get("DATA_DIR", "/data")
 
